@@ -1,6 +1,8 @@
-# Romi on Track
+# Romi Final Maze
 
 **Team Lightning McQueen: Melina Hoffmann and Alyssa Effland · ME 4305**
+
+**[Open the ME 4305 project portfolio](https://melinabean17.github.io/ME-3405-Final-Maze/)** · [Project repository](https://github.com/melinabean17/ME-3405-Final-Maze)
 
 This project programs a two-wheel Romi to navigate a printed course autonomously. It follows lines, changes lanes, uses bumpers to find a wall, completes a clockwise lap, and reverses into the finish. The project page documents a completed full-course run and shows three demonstrations.
 
